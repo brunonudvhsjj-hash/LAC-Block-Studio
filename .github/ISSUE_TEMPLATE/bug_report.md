@@ -19,7 +19,7 @@ Descreva o problema com suas palavras.
 **Seu celular**
 - Modelo: (ex.: Samsung A07)
 - Versão do Android: 
-- Versão do LAC Block Studio: (ex.: 2.9)
+- Versão do LAC Block Studio: (ex.: 1.0)
 
 **Print ou vídeo**
 Se der, anexe um print ou vídeo do problema.

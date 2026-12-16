@@ -6,7 +6,7 @@
 **Editor visual de comandos Triggerbox/CMD do Los Angeles Crimes, direto no celular.**
 Monte o programa arrastando blocos, copie o código gerado e cole na Triggerbox do jogo.
 
-![Versão](https://img.shields.io/badge/vers%C3%A3o-2.9-7C9EFF)
+![Versão](https://img.shields.io/badge/vers%C3%A3o-1.0-7C9EFF)
 ![Android](https://img.shields.io/badge/Android-7.0%2B-6FCF97)
 ![Tamanho](https://img.shields.io/badge/APK-285%20KB-E8B34B)
 ![Licença](https://img.shields.io/badge/licen%C3%A7a-c%C3%B3digo%20fechado-F28B82)
@@ -16,7 +16,7 @@ Monte o programa arrastando blocos, copie o código gerado e cole na Triggerbox 
 
 ## Baixar e instalar
 
-1. Vá na aba **[Releases](../../releases)** deste repositório e baixe o arquivo **`LAC-Block-Studio-v2.9.apk`** da versão mais recente.
+1. Vá na aba **[Releases](../../releases)** deste repositório e baixe o arquivo **`LAC-Block-Studio-v1.0.apk`** da versão mais recente.
 2. Abra o arquivo baixado no celular. Se o Android pedir, permita **instalar aplicativos de fontes desconhecidas** para o navegador/gerenciador de arquivos que você usou.
 3. Instale e abra. Funciona em Android 7.0 ou mais novo, em celular fraco também — o app inteiro tem menos de 300 KB.
 
