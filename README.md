@@ -1,0 +1,76 @@
+<div align="center">
+
+
+# LAC Block Studio
+
+**Editor visual de comandos Triggerbox/CMD do Los Angeles Crimes, direto no celular.**
+Monte o programa arrastando blocos, copie o código gerado e cole na Triggerbox do jogo.
+
+![Versão](https://img.shields.io/badge/vers%C3%A3o-2.9-7C9EFF)
+![Android](https://img.shields.io/badge/Android-7.0%2B-6FCF97)
+![Tamanho](https://img.shields.io/badge/APK-285%20KB-E8B34B)
+![Licença](https://img.shields.io/badge/licen%C3%A7a-c%C3%B3digo%20fechado-F28B82)
+
+
+</div>
+
+## Baixar e instalar
+
+1. Vá na aba **[Releases](../../releases)** deste repositório e baixe o arquivo **`LAC-Block-Studio-v2.9.apk`** da versão mais recente.
+2. Abra o arquivo baixado no celular. Se o Android pedir, permita **instalar aplicativos de fontes desconhecidas** para o navegador/gerenciador de arquivos que você usou.
+3. Instale e abra. Funciona em Android 7.0 ou mais novo, em celular fraco também — o app inteiro tem menos de 300 KB.
+
+> Atualizar é só instalar o APK novo por cima do antigo. Seu save, scripts e histórico continuam.
+
+## O que ele faz
+
+- **15 blocos** de programação: eventos (entrar, clicar, permanecer), cooldown, spawnar/reparar veículo, veículo fantasma, explodir, desenhar ícone, condições (corrida, skin, capacete, dado, moeda) e comando personalizado.
+- **220 comandos pré-definidos** prontos, separados dos blocos, com busca por nome e **hashtags de pesquisa** (`#roleplay`, `#sandbox`, `#spawn`, `#oficina` e mais).
+- **Veículos oficiais do jogo** na ordem certa: Sprinter, Chevelle, Hummingbird, JTM, Pride, Elissan, King, Zupra e Marock.
+- **Detector de erros** com mais de 14 mil padrões: bloco na ordem errada, configuração inválida e erro de digitação no comando personalizado, com explicação em português e correção em um toque.
+- **Código gerado na hora**, com cores por categoria e botão de copiar.
+- **Estrelinha ★**: salve o script com o nome que quiser. **Histórico** automático guarda seus últimos 50 programas.
+- **Exportar e importar scripts** (`.lacscript.json`) pra compartilhar com amigos.
+- **Salvamento automático** de tudo: programa, configurações, seção, pesquisa e onde você parou.
+- **Configurações**: ligar/desligar o vídeo de loading da abertura e esconder as barras do sistema (tela cheia).
+- Visual profissional escuro, animações com física, pílula líquida nas categorias, biblioteca em tela cheia e adaptação automática pra qualquer DPI — inclusive celular bem fraco.
+
+## Por que ele pede permissão de arquivos?
+
+Porque o save mora **fora do app**, na pasta **`Download/LAC Block Studio/`**:
+
+- Pode **desinstalar e instalar de novo** quando quiser: ao permitir o acesso a arquivos, o app pega a pasta em Downloads e continua exatamente de onde você parou — programa, scripts salvos, histórico e configurações.
+- Não quer mais o save? **Apague a pasta `LAC Block Studio` de Downloads** e ele começa do zero.
+- Sem permitir, o app funciona igual, mas o save fica dentro do app e some ao desinstalar.
+- **Privacidade:** o app funciona 100% offline, não coleta dados, não envia nada pra internet e não tem anúncios. A permissão serve só pra ler e gravar a própria pasta em Downloads.
+
+## Comandos: fontes e aviso
+
+Este é um **editor feito por fã**, sem nenhuma ligação com os desenvolvedores do Los Angeles Crimes. Os comandos foram pesquisados e confirmados na **documentação oficial** do jogo ([lacrimesonline.com/doc](https://www.lacrimesonline.com/doc)) e na comunidade **[LACLab](https://laclab.pages.dev/triggerbox)** — obrigado aos dois. As condições de capacete, dado e moeda foram confirmadas pela LACLab (ainda não estão na documentação oficial).
+
+Limitações conhecidas:
+
+- O tempo do veículo fantasma é configurado em segundos (a documentação oficial não diz a unidade).
+- Spawnar sem entrar usa coordenadas do mapa (`chat{/summon ...}`): confira a posição/rotação do seu mapa.
+- Se um comando mudar numa atualização do jogo, abra uma issue aqui no repositório.
+
+## Histórico de versões
+
+Veja o [CHANGELOG.md](CHANGELOG.md).
+
+## Problemas e sugestões
+
+Achou um bug ou tem uma ideia? Abra uma **[issue](../../issues)** — tem modelo prontinho pra relatório de bug e pra sugestão.
+
+## Licença
+
+**© free — todos os direitos reservados. Código fechado.**
+Este repositório é só a página de apresentação e download. É proibido copiar, redistribuir, modificar ou republicar o aplicativo (ou partes dele) sem permissão do autor. Baixar e usar o app no seu celular é liberado e bem-vindo. Veja [LICENSE.md](LICENSE.md).
+
+O vídeo de loading foi gerado por inteligência artificial a pedido do autor.
+
+---
+
+## English summary
+
+**LAC Block Studio** is a fan-made visual editor for Los Angeles Crimes Triggerbox/CMD commands, built for phones — including very weak ones (under 300 KB, Android 7.0+). It has 15 programming blocks, 220 ready-made preset combos with hashtag search, an error detector with 14,000+ patterns, named saved scripts (star), automatic history, script export/import, and an autosave stored in `Download/LAC Block Studio/` that survives uninstalling the app. It works fully offline and collects no data. Download the APK from **[Releases](../../releases)**. Closed source: © free, all rights reserved — free to download and use, not to copy or redistribute.
