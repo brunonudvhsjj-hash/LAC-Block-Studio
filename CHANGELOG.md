@@ -13,3 +13,4 @@ Primeira versão publicada do LAC Block Studio, editor visual de comandos Trigge
 - **Configurações**: ligar/desligar o vídeo de loading da abertura e esconder as barras do sistema (tela cheia imersiva).
 - Visual profissional escuro, animações com física, pílula líquida nas categorias, biblioteca em tela cheia e adaptação automática pra qualquer DPI — inclusive celular bem fraco. Menos de 300 KB, Android 7.0+, 100% offline, sem anúncios e sem coleta de dados.
 - Comandos pesquisados e confirmados na documentação oficial do jogo e na comunidade LACLab. Código fechado e protegido.
+- Visual caprichado: arte nos cards e blocos por categoria, cenas nos combos, fundos atmosféricos, fontes próprias e animações de celebração.
