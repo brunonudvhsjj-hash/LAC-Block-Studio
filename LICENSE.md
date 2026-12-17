@@ -18,6 +18,4 @@ O LAC Block Studio é um aplicativo de código fechado. Este repositório conté
 - exportar e compartilhar os **seus próprios scripts** criados no aplicativo;
 - abrir issues com relatórios de bug e sugestões.
 
-O vídeo de loading do aplicativo foi gerado por inteligência artificial a pedido do autor.
-
 Este é um projeto de fã, sem ligação com os desenvolvedores do Los Angeles Crimes. Nomes e comandos do jogo pertencem aos seus respectivos donos.

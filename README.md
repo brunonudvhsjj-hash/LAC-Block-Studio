@@ -3,7 +3,7 @@
 # LAC Block Studio
 
 **Editor visual de comandos Triggerbox/CMD do Los Angeles Crimes, direto no celular.**
-Monte o programa arrastando blocos, copie o código gerado e cole na Triggerbox do jogo.
+Crie seus scripts como projetos, monte o programa com blocos, copie o código gerado e cole na Triggerbox do jogo.
 
 </div>
 
@@ -11,22 +11,27 @@ Monte o programa arrastando blocos, copie o código gerado e cole na Triggerbox 
 
 1. Vá na aba **[Releases](../../releases)** deste repositório e baixe o arquivo **`LAC-Block-Studio-v1.0.apk`** da versão mais recente.
 2. Abra o arquivo baixado no celular. Se o Android pedir, permita **instalar aplicativos de fontes desconhecidas** para o navegador/gerenciador de arquivos que você usou.
-3. Instale e abra. Funciona em Android 7.0 ou mais novo, em celular fraco também — o app inteiro tem só 2,6 MB, com visual e animações caprichados.
+3. Instale e abra. Funciona em Android 7.0 ou mais novo. O APK tem cerca de 13 MB.
 
 > Atualizar é só instalar o APK novo por cima do antigo. Seu save, scripts e histórico continuam.
 
 ## O que ele faz
 
+- **Editor profissional em Jetpack Compose Material 3**, com tema **preto e branco**: fundo branco e o resto preto.
+- **Meus scripts**: tela inicial com seus projetos. Crie cada script com **nome, descrição e imagem de capa**.
+- **241 capas pré-definidas** com nomes pesquisáveis, foto da sua galeria e capas favoritas pra acessar rapidinho.
 - **15 blocos** de programação: eventos (entrar, clicar, permanecer), cooldown, spawnar/reparar veículo, veículo fantasma, explodir, desenhar ícone, condições (corrida, skin, capacete, dado, moeda) e comando personalizado.
 - **220 comandos pré-definidos** prontos, separados dos blocos, com busca por nome e **hashtags de pesquisa** (`#roleplay`, `#sandbox`, `#spawn`, `#oficina` e mais).
+- Botão flutuante **Adicionar** abre a biblioteca em folha inferior; o programa fica em **linha do tempo de blocos**, sem slider.
 - **Veículos oficiais do jogo** na ordem certa: Sprinter, Chevelle, Hummingbird, JTM, Pride, Elissan, King, Zupra e Marock.
-- **Detector de erros** com mais de 14 mil padrões: bloco na ordem errada, configuração inválida e erro de digitação no comando personalizado, com explicação em português e correção em um toque.
-- **Código gerado na hora**, com cores por categoria e botão de copiar.
-- **Estrelinha ★**: salve o script com o nome que quiser. **Histórico** automático guarda seus últimos 50 programas.
+- **Detector de erros** com mais de 14 mil padrões: bloco na ordem errada, configuração inválida e erro de digitação no comando personalizado, com explicação e correção em um toque.
+- **Código gerado na hora** em painel inferior, com botão de copiar.
+- **Estrelinha ★ e histórico** automático dos últimos 50 programas.
 - **Exportar e importar scripts** (`.lacscript.json`) pra compartilhar com amigos.
-- **Salvamento automático** de tudo: programa, configurações, seção, pesquisa e onde você parou.
-- **Configurações**: ligar/desligar o vídeo de loading da abertura e esconder as barras do sistema (tela cheia).
-- Visual profissional escuro, animações com física, pílula líquida nas categorias, biblioteca em tela cheia e adaptação automática pra qualquer DPI — inclusive celular bem fraco.
+- **Salvamento automático** em Downloads: projetos, capas, configurações e onde você parou.
+- **11 idiomas**, escolhidos na primeira abertura e trocáveis nas Configurações.
+- Tela de abertura com **indicador de loading que muda de forma**, logo preto e branco sem fundo e duração de cerca de 5 segundos.
+- **Configurações**: ligar/desligar a tela de loading e esconder as barras do sistema (tela cheia).
 
 ## Por que ele pede permissão de arquivos?
 
@@ -51,7 +56,7 @@ Limitações conhecidas:
 
 Autor: **Bruno Nunes de Lima da Silva**.
 
-- **Celular Android 1.0 (APK)** — versão completa: 15 blocos, 220 pré-definidos, detector de erros, 11 idiomas, estrela/histórico e salvamento automático. 2,6 MB, Android 7.0+.
+- **Celular Android 1.0 (APK)** — versão completa reconstruída em Jetpack Compose Material 3, tema preto e branco, projetos com nome/descrição/capa, 241 capas pré-definidas, 15 blocos, 220 pré-definidos, detector de erros, 11 idiomas, estrela/histórico e salvamento automático. Cerca de 13 MB, Android 7.0+.
 - **Computador 32 bits** — versão leve pra PC fraco ou antigo, um único `.exe` de 179 KB, sem instalador.
 - **Computador 64 bits** — versão pra PC forte, com visual rico e animações, um único `.exe` de 4,7 MB, sem instalador.
 
@@ -70,10 +75,8 @@ Achou um bug ou tem uma ideia? Abra uma **[issue](../../issues)** — tem modelo
 **© Bruno Nunes de Lima da Silva — todos os direitos reservados. Código fechado.**
 Este repositório é só a página de apresentação e download. É proibido copiar, redistribuir, modificar ou republicar o aplicativo (ou partes dele) sem permissão do autor. Baixar e usar o app no seu celular é liberado e bem-vindo. Veja [LICENSE.md](LICENSE.md).
 
-O vídeo de loading foi gerado por inteligência artificial a pedido do autor.
-
 ---
 
 ## English summary
 
-**LAC Block Studio** is a fan-made visual editor for Los Angeles Crimes Triggerbox/CMD commands, built for phones — including very weak ones (2.6 MB, Android 7.0+). It has 15 programming blocks, 220 ready-made preset combos with hashtag search, an error detector with 14,000+ patterns, named saved scripts (star), automatic history, script export/import, 11 interface languages (English, Español, Français, Deutsch, Italiano, Português (Brasil), 简体中文, 繁體中文, 日本語, 한국어, Русский) chosen on first launch, and an autosave stored in `Download/LAC Block Studio/` that survives uninstalling the app. It works fully offline and collects no data. Download the APK from **[Releases](../../releases)**. Closed source: © Bruno Nunes de Lima da Silva, all rights reserved — free to download and use, not to copy or redistribute.
+**LAC Block Studio** is a fan-made visual editor for Los Angeles Crimes Triggerbox/CMD commands, rebuilt 100% in Jetpack Compose Material 3 with a black-and-white theme (white background, black everything). It opens on a projects home (Meus scripts): create each script with a name, description and cover image — 241 searchable preset covers, your own gallery photo, and favorites. A floating Add button opens the library bottom sheet; blocks form a timeline, with no slider. It has 15 programming blocks, 220 ready-made preset combos with hashtag search, an error detector with 14,000+ patterns, star/history, script export/import, 11 interface languages, a morphing loading-indicator splash (about 5 seconds), and an autosave in `Download/LAC Block Studio/` that survives uninstalling. About 13 MB, Android 7.0+, fully offline, no data collection. Download the APK from **[Releases](../../releases)**. PC versions: 32 bits and 64 bits. Closed source: © Bruno Nunes de Lima da Silva, all rights reserved — free to download and use, not to copy or redistribute.
