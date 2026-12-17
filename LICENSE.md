@@ -1,6 +1,6 @@
 # Licença — código fechado
 
-**© free — todos os direitos reservados.**
+**© Bruno Nunes de Lima da Silva — todos os direitos reservados.**
 
 O LAC Block Studio é um aplicativo de código fechado. Este repositório contém apenas a página de apresentação, imagens, documentação e o histórico de versões. O código-fonte não é público.
 

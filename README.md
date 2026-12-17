@@ -64,7 +64,7 @@ Achou um bug ou tem uma ideia? Abra uma **[issue](../../issues)** — tem modelo
 
 ## Licença
 
-**© free — todos os direitos reservados. Código fechado.**
+**© Bruno Nunes de Lima da Silva — todos os direitos reservados. Código fechado.**
 Este repositório é só a página de apresentação e download. É proibido copiar, redistribuir, modificar ou republicar o aplicativo (ou partes dele) sem permissão do autor. Baixar e usar o app no seu celular é liberado e bem-vindo. Veja [LICENSE.md](LICENSE.md).
 
 O vídeo de loading foi gerado por inteligência artificial a pedido do autor.
@@ -73,4 +73,4 @@ O vídeo de loading foi gerado por inteligência artificial a pedido do autor.
 
 ## English summary
 
-**LAC Block Studio** is a fan-made visual editor for Los Angeles Crimes Triggerbox/CMD commands, built for phones — including very weak ones (2.6 MB, Android 7.0+). It has 15 programming blocks, 220 ready-made preset combos with hashtag search, an error detector with 14,000+ patterns, named saved scripts (star), automatic history, script export/import, 11 interface languages (English, Español, Français, Deutsch, Italiano, Português (Brasil), 简体中文, 繁體中文, 日本語, 한국어, Русский) chosen on first launch, and an autosave stored in `Download/LAC Block Studio/` that survives uninstalling the app. It works fully offline and collects no data. Download the APK from **[Releases](../../releases)**. Closed source: © free, all rights reserved — free to download and use, not to copy or redistribute.
+**LAC Block Studio** is a fan-made visual editor for Los Angeles Crimes Triggerbox/CMD commands, built for phones — including very weak ones (2.6 MB, Android 7.0+). It has 15 programming blocks, 220 ready-made preset combos with hashtag search, an error detector with 14,000+ patterns, named saved scripts (star), automatic history, script export/import, 11 interface languages (English, Español, Français, Deutsch, Italiano, Português (Brasil), 简体中文, 繁體中文, 日本語, 한국어, Русский) chosen on first launch, and an autosave stored in `Download/LAC Block Studio/` that survives uninstalling the app. It works fully offline and collects no data. Download the APK from **[Releases](../../releases)**. Closed source: © Bruno Nunes de Lima da Silva, all rights reserved — free to download and use, not to copy or redistribute.
