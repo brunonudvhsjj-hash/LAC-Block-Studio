@@ -6,10 +6,16 @@
 **Editor visual de comandos Triggerbox/CMD do Los Angeles Crimes, direto no celular.**
 Monte o programa arrastando blocos, copie o código gerado e cole na Triggerbox do jogo.
 
-![Versão](https://img.shields.io/badge/vers%C3%A3o-1.0-7C9EFF)
-![Android](https://img.shields.io/badge/Android-7.0%2B-6FCF97)
-![Tamanho](https://img.shields.io/badge/APK-2%2C6%20MB-E8B34B)
-![Licença](https://img.shields.io/badge/licen%C3%A7a-c%C3%B3digo%20fechado-F28B82)
+[![Download](https://img.shields.io/badge/Download-Release%20v1.0-2EA44F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/brunonudvhsjj-hash/LAC-Block-Studio/releases/tag/v1.0)
+![Versão 1.0](https://img.shields.io/badge/Vers%C3%A3o-1.0-0969DA?style=for-the-badge)
+![Android](https://img.shields.io/badge/Android-7.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![Windows 32 bits](https://img.shields.io/badge/Windows-32%20bits-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![Windows 64 bits](https://img.shields.io/badge/Windows-64%20bits-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+
+![Licença código fechado](https://img.shields.io/badge/Licen%C3%A7a-c%C3%B3digo%20fechado-D73A49?style=for-the-badge)
+![Autor Bruno Nunes de Lima da Silva](https://img.shields.io/badge/Autor-Bruno%20Nunes%20de%20Lima%20da%20Silva-8250DF?style=for-the-badge)
+![Idiomas 11](https://img.shields.io/badge/Idiomas-11-7C9EFF?style=for-the-badge)
+![Pré-definidos 220](https://img.shields.io/badge/Pr%C3%A9--definidos-220-E8B34B?style=for-the-badge)
 
 
 </div>
