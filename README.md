@@ -8,7 +8,7 @@ Monte o programa arrastando blocos, copie o código gerado e cole na Triggerbox 
 
 ![Versão](https://img.shields.io/badge/vers%C3%A3o-1.0-7C9EFF)
 ![Android](https://img.shields.io/badge/Android-7.0%2B-6FCF97)
-![Tamanho](https://img.shields.io/badge/APK-2%2C4%20MB-E8B34B)
+![Tamanho](https://img.shields.io/badge/APK-2%2C6%20MB-E8B34B)
 ![Licença](https://img.shields.io/badge/licen%C3%A7a-c%C3%B3digo%20fechado-F28B82)
 
 
@@ -18,7 +18,7 @@ Monte o programa arrastando blocos, copie o código gerado e cole na Triggerbox 
 
 1. Vá na aba **[Releases](../../releases)** deste repositório e baixe o arquivo **`LAC-Block-Studio-v1.0.apk`** da versão mais recente.
 2. Abra o arquivo baixado no celular. Se o Android pedir, permita **instalar aplicativos de fontes desconhecidas** para o navegador/gerenciador de arquivos que você usou.
-3. Instale e abra. Funciona em Android 7.0 ou mais novo, em celular fraco também — o app inteiro tem só 2,4 MB, com visual e animações caprichados.
+3. Instale e abra. Funciona em Android 7.0 ou mais novo, em celular fraco também — o app inteiro tem só 2,6 MB, com visual e animações caprichados.
 
 > Atualizar é só instalar o APK novo por cima do antigo. Seu save, scripts e histórico continuam.
 
@@ -73,4 +73,4 @@ O vídeo de loading foi gerado por inteligência artificial a pedido do autor.
 
 ## English summary
 
-**LAC Block Studio** is a fan-made visual editor for Los Angeles Crimes Triggerbox/CMD commands, built for phones — including very weak ones (2.4 MB, Android 7.0+). It has 15 programming blocks, 220 ready-made preset combos with hashtag search, an error detector with 14,000+ patterns, named saved scripts (star), automatic history, script export/import, and an autosave stored in `Download/LAC Block Studio/` that survives uninstalling the app. It works fully offline and collects no data. Download the APK from **[Releases](../../releases)**. Closed source: © free, all rights reserved — free to download and use, not to copy or redistribute.
+**LAC Block Studio** is a fan-made visual editor for Los Angeles Crimes Triggerbox/CMD commands, built for phones — including very weak ones (2.6 MB, Android 7.0+). It has 15 programming blocks, 220 ready-made preset combos with hashtag search, an error detector with 14,000+ patterns, named saved scripts (star), automatic history, script export/import, 11 interface languages (English, Español, Français, Deutsch, Italiano, Português (Brasil), 简体中文, 繁體中文, 日本語, 한국어, Русский) chosen on first launch, and an autosave stored in `Download/LAC Block Studio/` that survives uninstalling the app. It works fully offline and collects no data. Download the APK from **[Releases](../../releases)**. Closed source: © free, all rights reserved — free to download and use, not to copy or redistribute.
