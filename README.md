@@ -54,6 +54,16 @@ Limitações conhecidas:
 - Spawnar sem entrar usa coordenadas do mapa (`chat{/summon ...}`): confira a posição/rotação do seu mapa.
 - Se um comando mudar numa atualização do jogo, abra uma issue aqui no repositório.
 
+## Versões
+
+Autor: **Bruno Nunes de Lima da Silva**.
+
+- **Celular Android 1.0 (APK)** — versão completa: 15 blocos, 220 pré-definidos, detector de erros, 11 idiomas, estrela/histórico e salvamento automático. 2,6 MB, Android 7.0+.
+- **Computador 32 bits** — versão leve pra PC fraco ou antigo, um único `.exe` de 179 KB, sem instalador.
+- **Computador 64 bits** — versão pra PC forte, com visual rico e animações, um único `.exe` de 4,7 MB, sem instalador.
+
+Código fechado. Aplicativo feito por fã, sem ligação com os desenvolvedores do Los Angeles Crimes.
+
 ## Histórico de versões
 
 Veja o [CHANGELOG.md](CHANGELOG.md).

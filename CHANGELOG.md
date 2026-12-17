@@ -15,3 +15,5 @@ Primeira versão publicada do LAC Block Studio, editor visual de comandos Trigge
 - Comandos pesquisados e confirmados na documentação oficial do jogo e na comunidade LACLab. Código fechado e protegido.
 - Visual caprichado: arte nos cards e blocos por categoria, cenas nos combos, fundos atmosféricos, fontes próprias e animações de celebração.
 - **11 idiomas**: na primeira abertura o app pergunta o idioma — English, Español, Français, Deutsch, Italiano, Português (Brasil), 简体中文, 繁體中文, 日本語, 한국어 e Русский — com tudo traduzido (blocos, 220 pré-definidos, detector de erros, configurações) e troca a qualquer hora nas Configurações.
+- **Versões de computador** (ainda na 1.0): **32 bits** leve pra PC fraco ou antigo (`.exe` único de 179 KB, sem instalador) e **64 bits** pra PC forte, com visual rico e animações (`.exe` único de 4,7 MB, sem instalador), com os mesmos 15 blocos, 220 pré-definidos e saída CMD do celular.
+- Autor: **Bruno Nunes de Lima da Silva**. Código fechado, aplicativo feito por fã.
